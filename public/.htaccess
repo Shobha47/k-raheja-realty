@@ -1,0 +1,3 @@
+RewriteEngine on
+RewriteCond %{HTTP_HOST} ^krahejarealty.com [NC]
+RewriteRule ^(.*)$ https://www.krahejarealty.com/$1 [L,R=301]

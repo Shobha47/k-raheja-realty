@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /brochure/interface-heights/compliance-certificate.pdf
+Disallow: /brochure/interface-heights/environment-clerance-certificate.pdf
+Disallow: /brochure/raheja-residency/compliance-certificate.pdf
+Disallow: /brochure/raheja-residency/environment-clerance-certificate.pdf
+Disallow: /cgi-bin/
+Sitemap: https://www.krahejarealty.com/sitemap.xml

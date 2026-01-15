@@ -1,0 +1,1965 @@
+@media (min-width: 1601px) and (max-width: 1920px){
+img.fev-christmas {
+        height: 179px;
+        position: absolute;
+        left: 249px;
+        top: 15.2%;
+    }
+.fev-christmas2 {
+        height: 250px;
+        position: absolute;
+        left: 216px;
+        bottom: 18.2%;
+    }
+}
+
+@media (max-width: 1600px) {
+  .vector {
+        top: 10em;
+        width: 18%;
+    }
+  
+  .con_box {
+    height: 210px;
+  }
+      .con_box:hover {
+        height: 420px;
+    } 
+  .title-gallery-col {
+    width: 31.333%;
+    margin: 1%;
+    height: 360px;
+    float: left;
+    position: relative;
+  }
+  .mySwiperNew {
+    height: 490px;
+  }
+  .value_slider_inner {
+    height: 500px;
+  }
+
+  
+}
+@media (min-width: 1446px) and (max-width: 1540px){
+    img.fev-christmas {
+  height: 170px !important;
+  position: absolute;
+  left: 70px !important;
+  top: 12.3% !important;
+}
+.fev-christmas2 {
+    height: 250px !important;
+    position: absolute;
+    left: 29px !important;
+    bottom: 18.9% !important;
+}
+
+        .proj_spec_inner {
+                height: 600px;
+        }
+
+        .swiper-bottom-overlay {
+                bottom: 124px;
+    left: 0;
+        }
+
+}
+@media (max-width: 1400px) {
+  .vector {
+        top: 15em;
+        width: 25%;
+    }
+  
+  .value_slider_inner {
+    height: 438px;
+  }
+  .spec-img {
+    height: 383px;
+  }
+        .image-wrapper {
+    position: absolute;
+    left: 111px;
+    top: -33px;
+    transform: translateX(-100%);
+}
+
+        .title-image {
+    height: 240px;
+    width: auto;
+}
+
+        .image-wrapper-sec {
+    position: absolute;
+    left: 120px;
+    top: -38px;
+    transform: translateX(-100%);
+}
+
+        .title-image-sec {
+    height: 260px;
+    width: auto;
+}
+
+}
+@media (min-width: 1300px) and (max-width: 1445px){
+        img.fev-christmas {
+        height: 280px !important;
+        position: absolute;
+        left: -26px !important;
+        top: 13% !important;
+    }
+        .fev-christmas2 {
+        height: 340px !important;
+        position: absolute;
+        left: -55px !important;
+        bottom: 18.6% !important;
+    }
+
+        .proj_about_right_g {
+    margin-left: calc(9% + 1rem);
+    width: calc(30% - 2rem);
+    margin-right: 1rem;
+    flex: 0 0 auto;
+    margin-bottom: 3rem;
+}
+
+
+.image-wrapper {
+position: absolute;
+        left: -104.5px;
+        top: -13px;
+
+}
+        
+.title-image {
+height: 180px;
+width: auto;
+}
+
+   .image-wrapper-sec {
+position: absolute;
+        left: -105px;
+        top: -13px;
+
+   }
+
+
+.title-image-sec {
+height: 180px;
+        width: auto;
+}
+}
+
+@media (min-width: 1200px) and (max-width: 1400px){
+     .proj_spec_inner {
+                height: 600px;
+        }
+
+        .swiper-bottom-overlay {
+                bottom: 124px;
+    left: 0;
+        }
+
+}
+@media (min-width: 1200px) and (max-width: 1290px){
+        
+   .vector {
+        top: 15em;
+        width: 15%;
+    }
+
+        .section h2 {
+margin-bottom: 10px;
+}
+
+        .blog-ul-data li {
+    font-size: 30px !important;
+}
+
+        h3 {
+    font-size: 30px;
+    line-height: 40px;
+}
+
+        .rich-cms li {
+    max-width: 80em;
+    color: #000;
+    /* margin-bottom: 1.75em; */
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 140%;
+}
+
+ .rich-cms p {
+    max-width: 80em;
+    color: #000;
+    margin-bottom: 20px;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 140%;
+}
+
+        .rich-cms ol p {
+    font-size: 22px !important;
+    line-height: 35px !important;
+    margin-top: 5px;
+}
+
+        .proj_banner .banner_content h1 {
+    font-size: 40px !important;
+    line-height: 63px;
+    text-shadow: 1px 1px 1px #000;
+}
+        
+  h1.main-title.christmas{
+    margin-left: 70px;
+  }
+
+        h2 {
+font-size: 44px;
+line-height: 55px;
+border-left: 5px solid #aa8059;
+padding-left: 20px;
+}
+        
+.main-title, h1, h1 span {
+line-height: 55px;
+font-size: 44px !important;
+}
+
+.main-title span {
+font-size: 44px;
+line-height: 55px;
+}
+        
+    img.fev-christmas {
+        height: 170px;
+        position: absolute;
+        left: 13px;
+        top: 10.9%;
+    }
+
+    .fev-christmas2 {
+        height: 250px;
+        position: absolute;
+        left: 2px;
+        bottom: 19.2%;
+    }
+    h1.main-title.christman02 {
+        margin-left: 100px;
+    }
+}
+@media (min-width: 1025px) and (max-width: 1190px) {
+  .vector {
+      top: 9em;
+      width: 18%;
+  }
+
+  .key-points li {
+    font-size: 17px ! Important;
+  }
+      img.fev-christmas {  
+      height: 240px !important;
+      position: absolute;
+      left: 25px !important;
+      top: 10.5% !important;
+    }
+    .fev-christmas2 {
+      height: 330px !important;
+      position: absolute;
+      left: -6px !important;
+      bottom: 19.1% !important;
+    }
+}
+@media (max-width: 1300px) {
+
+                .ml65-title-sec {
+  margin-left: 35px;
+}
+
+                      .ml35-title {
+  margin-left: 45px;
+}
+
+.image-wrapper {
+position: absolute;
+        left: 2.5px;
+        top: -18px;
+
+}
+
+.title-image {
+        height: 130px;
+        width: auto;
+}
+
+.image-wrapper-sec {
+position: absolute;
+        left: 3px;
+        top: -9px;
+
+}
+
+.title-image-sec {
+height: 120px;
+        width: auto;
+}
+
+  h1.ml60 {
+  margin-left: 60px;
+  }
+  
+  .con_box h3 {
+    font-size: 20px;
+    line-height: 20px;
+  }
+  .con_box ul li {
+    font-size: 20px;
+  }
+  .value_slider_inner {
+    height: 406px;
+  }
+
+}
+
+@media (max-width: 1200px) {
+  
+  .vector {
+        top: 15em;
+        width: 30%;
+    }
+  
+  .col_50 {
+    width: 100%;
+  }
+
+  .chalets-item__name {
+    font-size: 20px;
+  }
+  .chalets-item__name span {
+    font-size: 24px;
+  }
+  .chalets-item .chalets-item__img {
+    height: 250px;
+  }
+  .chalets-item__text p {
+    font-size: 20px;
+  }
+  .banner_title .video-banner-title {
+    font-size: 35px;
+  }
+  h1 {
+    font-size: 2.5rem;
+  }
+  h1 span {
+    font-size: 2rem;
+  }
+  .main-title {
+    font-size: 2.5rem;
+    line-height: 2rem;
+  }
+
+  .main-title span {
+    font-size: 2rem;
+    line-height: 2rem;
+  }
+  h2 {
+    font-size: 2rem;
+    line-height: 3rem;
+  }
+  h2 span {
+    font-size: 1.5rem;
+    line-height: 3rem;
+  }
+  .chalets-item__key span {
+    padding: 8px 15px;
+    margin-top: 15px;
+  }
+  .chalets-item__text {
+    margin-top: 0px;
+  }
+  .cards__img {
+    height: 17rem;
+    margin-bottom: 1rem;
+  }
+  .footer-menu a {
+    font-size: 1.1rem;
+  }
+  .newsletter-form {
+    margin-left: 0;
+    width: 40%;
+    margin-right: 0rem;
+    flex: 0 0 auto;
+    position: relative;
+    margin-bottom: 3rem;
+  }
+  .footer-contact {
+    margin-left: 1%;
+    width: 58%;
+    margin-right: 1%;
+    flex: 0 0 auto;
+  }
+  .chalets-hover {
+    display: none;
+  }
+  .chalets-item.animation-done:hover .chalets-item__name {
+    transform: translateY(0);
+  }
+
+  .chalets-item.animation-done:hover .chalets-item__name a {
+    color: #4a4a49;
+  }
+
+  .chalets-item.animation-done:hover .chalets-item__name a span {
+    color: #aa8059;
+  }
+
+  .cards__title h3 {
+    font-size: 1.3rem;
+    line-height: 1em;
+  }
+  .header_enquiry a {
+    padding: 10px 86px;
+  }
+  .col_70 {
+    padding: 0px 10px;
+  }
+  .mission_txt_less {
+    padding-top: 0px;
+  }
+  .pc {
+    display: none;
+  }
+  .mob {
+    display: block;
+  }
+
+        .disclaimer-pc {
+  display: block;
+}
+
+.disclaimer-mob {
+  display: none;
+}
+  .mob-flex {
+    display: flex;
+    justify-content: center;
+  }  
+  .proj_about_left p {
+    color: #fff;
+    font-size: 20px;
+    line-height: 25px;
+  }
+  .proj_about_right {
+    margin-left: 11%;
+    width: 33%;
+    margin-right: 1rem;
+    flex: 0 0 auto;
+    margin-bottom: 3rem;
+  }
+  .proj_about_left:after {
+    bottom: -4rem;
+    right: -4rem;
+  }
+
+  .spec_content {
+    flex-direction: column-reverse;
+  }
+  .spec_content_right {
+    margin-left: 0;
+    width: 100%;
+    margin-right: 0;
+    top: 0;
+    margin-bottom: 0;
+  }
+  .spec_content_right:after {
+    left: -1.5rem;
+    top: -3rem;
+    bottom: -2rem;
+  }
+  .spec_content_left {
+    width: 100%;
+    max-width: 700px;
+    margin: auto;
+    margin-top: 4rem;
+  }
+  .con_box {
+    width: 45%;
+    min-height: 337px;
+  }
+  .con_box ul {
+    opacity: 1;
+  }
+  .con_box:hover {
+    height: 337px;
+  }
+  .proj_banner .banner_content {
+    top: 40%;
+    text-align: right;
+    right: 10px;
+    width: auto;
+  }
+  .spec_slide {
+    height: 30rem;
+  }
+  .cp-btn:hover span {
+    margin-left: 10px;
+  }
+  .banner_content h1 {
+    font-size: 40px;
+  }
+  .cp_row {
+    flex-flow: column;
+  }
+  .reverse {
+    flex-flow: column-reverse;
+    display: flex;
+  }
+  h3 {
+    font-size: 1.5rem;
+    line-height: 1.2em;
+  }
+  .contact_txt h3 {
+    font-size: 18px;
+  }
+  .contact_txt p {
+    font-size: 20px;
+  }
+  h4 {
+    font-weight: 600;
+    font-size: 20px;
+  }
+  .buying_txt {
+    padding: 20px;
+  }
+  .buying_txt h3 {
+    font-size: 20px;
+  }
+  .buying_row {
+    flex-flow: row;
+  }
+  .img span {
+    font-size: 20px;
+  }
+  .menu_photo {
+    display: none;
+  }
+  .mySwiperNew {
+    height: 300px;
+  }
+  .img:hover img {
+    transform: scale(1);
+    box-shadow: none;
+    border: 0px solid #e62025;
+  }
+
+  .hospitality_main h3 {
+    margin-bottom: 20px;
+  }
+  .react-tabs__tab--selected {
+    background: #cbb29a !important;
+  }
+  .react-tabs__tab:focus:after {
+    height: 0 !important;
+  }
+  .value_slider_inner {
+    height: auto;
+  }
+  .blog_list_main {
+    max-width: 124em;
+  }
+  .card-text .data {
+    font-size: 2em;
+  }
+  .card-text .time {
+    font-size: 2em;
+  }
+  .heading-blog {
+    font-size: 4em;
+  }
+  .text-blog {
+    font-size: 2em;
+  }
+  .link-author {
+    font-size: 3em;
+  }
+  .blog-post {
+    max-width: 124em;
+  }
+  .rich-cms {
+    max-width: 100%;
+  }
+  .heading-1 {
+    max-width: 100%;
+    font-size: 8em;
+  }
+  .data.no-caps {
+    font-size: 3em;
+  }
+  .rich-cms p,
+  .rich-cms li {
+    max-width: 100%;
+    margin-bottom: 1.75em;
+    font-size: 4em;
+  }
+  .recent-posts {
+    display: none;
+  }
+  .box-post {
+    flex-flow: column;
+  }
+  .text-block-13 {
+    font-size: 4em;
+  }
+  .w-embed {
+    height: 10em;
+    display: flex;
+    width: auto;
+    height: 18em;
+  }
+  .w-embed button {
+    margin-right: 15px;
+  }
+  .sticky-icon {
+    max-width: 100%;
+  }
+  .mobie_enquiry a {
+    font-size: 20px;
+    padding: 20px 0;
+  }
+  .thankyou_data h1 {
+    font-size: 5rem;
+    line-height: 1em;
+  }
+  .thankyou_data h3 {
+    font-size: 2rem;
+  }
+  .mobile-whatsapp {
+    display: block;
+  }
+  .whatsapp-gif {
+    display: none;
+  }
+  .about-sandeep-img {
+    height: 387px;
+  }
+  .react-logo-outer:hover .ganpati {
+    height: 0px;
+    width: 0px;
+    display: none;
+  }
+  .testim-slider {
+    height: auto;
+    margin-bottom: 10px;
+  }
+  .tab-enquiry {
+    display: block;
+  }
+  .sitemap-col {
+    width: 50%;
+  }
+  .blog-img {
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .blog-img-col,
+  .blog-img-col-3 {
+    display: block;
+    position: relative;
+    width: 90%;
+    max-width: 800px;
+    height: 500px;
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 800px) {
+
+             .disclaimer-mob-about-slider {
+width: 330px;
+float: left;
+height: 435px;
+}
+     
+         .half_img_g {
+        margin-top: 0;
+        height: 34rem;
+        margin-bottom: 2rem;
+        position: relative;
+    }
+
+                .disclaimer-pc {
+  display: none;
+}
+
+        .disclaimer-content img {
+    width: 300px;
+}
+
+.disclaimer-mob {
+  display: block;
+}
+
+        .image-wrapper {
+position: absolute;
+left: -17.5px;
+top: -19px;
+}
+
+        .title-image {
+height: 85px;
+width: auto;
+}
+
+   .image-wrapper-sec {
+position: absolute;
+left: -18px;
+top: -24px;
+}
+
+   .title-image-sec {
+height: 90px;
+width: auto;
+}     
+  
+  .vector {
+        top: 4em;
+        width: 30%;
+    }
+
+  .fev-navratri {
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: -30px;
+    width: 100%;
+}
+
+  .fev-navratri img {
+    width: 400px;
+}
+  p {
+    font-size: 20px;
+    line-height: 25px;
+  }
+  .chalets-wrapp {
+    display: block;
+  }
+  .chalets-item .chalets-item__img {
+    height: 350px;
+  }
+  .chalets-item__name {
+    font-size: 30px;
+  }
+  .chalets-item__name span {
+    font-size: 20px;
+    line-height: 30px; /*Add css on 9-7-2024 */
+  }
+  .cards__img,
+  .completed_sec .cards__img {
+    height: 14rem;
+    margin-bottom: 0.5rem;
+  }
+  .footer-menu a {
+    font-size: 1.3rem;
+    margin-right: 8.05479%;
+    padding: 1rem 0;
+  }
+  .footer {
+    padding-top: 1rem;
+  }
+  .newsletter-form {
+    width: 100%;
+  }
+  .footer-contact {
+    width: 98%;
+  }
+  .menu_photo {
+    display: none;
+  }
+  .footer-menu {
+    display: block;
+  }
+  .slider__nav--left {
+    right: auto;
+    left: 0;
+    width: 100%;
+    justify-content: unset;
+    top: auto;
+    bottom: 0;
+    display: flex !important;
+    position: relative;
+    z-index: 1;
+    transform: translateY(0%);
+    justify-content: center;
+    margin-top: 10px;
+  }
+  .proj_about_left {
+    margin-left: 0;
+    width: 100%;
+    margin-right: 0;
+    flex: 0 0 auto;
+    z-index: 1;
+    padding: 10px;
+    margin-bottom: 1rem; /*Change margin-bottom: 3rem css on 9-7-2024 */
+  }
+  .proj_about_left:after {
+    bottom: -3rem;
+    right: 0rem;
+    left: 0rem;
+    top: -3rem;
+  }
+  .proj_about_right {
+    margin-left: 0;
+    width: 100%;
+    margin-right: 0;
+    flex: 0 0 auto;
+    margin: 0 auto;
+    margin-bottom: 0rem;
+    margin-top: 0rem; /*Change margin-top: 3rem css on 9-7-2024 */
+    max-width: 400px;
+    padding: 10px;
+  }
+  .half_img {
+    margin-top: 0rem;
+    height: 25rem;
+    margin-bottom: 2rem;
+    position: relative;
+  }
+  .proj_banner .banner_content h1 {
+    font-size: 45px;
+    text-shadow: 1px 1px 1px #000;
+  }
+  .spec_slide {
+    height: 20rem;
+  }
+  .slider__nav-button--circle button {
+    width: 2rem;
+    height: 2rem;
+  }
+  .slider__nav-button--circle button svg {
+    width: 30px;
+    color: #fff;
+  }
+  .slider__nav {
+    top: 0;
+    right: 0px; /*Change css on right: -20px on 5-7-2024 */
+    left: 68%; /*Add Css on 5-7-2024 */
+    position: relative;
+    width: 5.5rem;
+    height: 3rem;
+    margin-bottom: 30px; /*Change css on margin-bottom: 20px on 5-7-2024 */
+  }
+  .banner_content h1 {
+    font-size: 35px;
+  }
+  .banner_content h2 {
+    font-size: 20px;
+  }
+  .title-gallery-col {
+    width: 48%;
+    margin: 1%;
+  }
+  .testimonail_col {
+    width: 48%;
+    float: left;
+    margin: 1%;
+  }
+  .contact-flex {
+    display: flex;
+    flex-flow: column;
+  }
+  .contact-flex-reverse {
+    flex-flow: column-reverse;
+  }
+  .contact_details {
+    width: 100%;
+    float: left;
+  }
+  .contact_map {
+    width: 100%;
+    float: left;
+  }
+  .section {
+    padding-top: 50px;
+    padding-bottom: 30px;
+  }
+  .section h2 {
+    margin-bottom: 30px;
+    padding-left: 10px;
+  }
+  .hos_col {
+    margin-top: 0px;
+  }
+  .col_50 {
+    padding: 0;
+    margin-bottom: 10px;
+  }
+  .tile-gallery-sec h2 {
+    text-align: left;
+  }
+  .buying_row {
+    flex-flow: column;
+    margin-bottom: 30px;
+    padding: 20px;
+  }
+  .reverse {
+    flex-flow: column-reverse;
+    display: flex;
+  }
+  .buying_col {
+    width: 100%;
+  }
+  .table_sec h3 {
+    font-size: 20px;
+    margin-bottom: 30px;
+  }
+  .table_sec table td,
+  .table_sec table th {
+    font-size: 20px;
+  }
+  .buying_txt p {
+    font-size: 20px;
+    line-height: 25px;
+  }
+  .awards-col-2 {
+    width: 98%;
+  }
+  .awards-col-3 {
+    width: 98%;
+  }
+  .menu_container {
+    padding: 30px 44px;
+  }
+  .video_banner {
+    position: relative;
+    height: 600px;
+    min-height: 0;
+    max-height: 100vh;
+  }
+  .slider__nav-button--circle {
+    background-color: none;
+    border: 0px solid #000;
+    background-color: transparent;
+  }
+  .medium-pt-128 {
+    padding-top: 5rem;
+  }
+  .accordion-title {
+    flex-direction: row;  /* Change to flex-direction: column-reverse on 12-6-24*/
+    padding: 5px 10px 0px !important; /* Added Css on 9-7-2024 */
+    margin-bottom: 5px;
+  }
+  .circle {
+    margin-right: 0;
+    margin-top: 5px;
+    margin-bottom: 5px;
+  }
+  .accordion-title,
+  .accordion-content {
+    padding: 1px 10px;
+    margin-top: 5px;
+  }
+  .accordion-item {
+    margin-bottom: 10px;
+  }
+  .swiper-banner {
+    height: 60vh;
+  }
+  .blog_list_item {
+    flex-flow: column;
+  }
+  .card-text {
+    margin-left: 0;
+    margin-bottom: 10em;
+    margin-top: 3em;
+  }
+  .blog_list_img {
+    width: 100%;
+    max-height: 80em;
+    max-width: 100%;
+    min-height: 80em;
+  }
+  .card-text .data {
+    font-size: 3em;
+  }
+  .card-text .time {
+    font-size: 3em;
+  }
+  .heading-blog {
+    font-size: 8em;
+  }
+  .text-blog {
+    font-size: 4em;
+  }
+  .link-author {
+    font-size: 5em;
+  }
+  .bginsection h1 {
+    padding-left: 10px;
+  }
+  .modal-header {
+    padding: 25px 10px;
+    padding-bottom: 0;
+  }
+  .popup_form_field label {
+    margin-top: 15px;
+  }
+  .modal-body {
+    padding: 10px 10px;
+  }
+  .about-sandeep-img {
+    height: 260px;
+  }
+
+  .react-logo-outer {
+    margin-left: 0px;
+  }
+  .header_enquiry {
+    width: 325px;
+  }
+  .header_enquiry .header-enq {
+    width: 160px;
+    padding: 10px 20px;
+  }
+  .header_enquiry .header-enq:hover {
+    padding-right: 0px;
+  }
+
+  .testim-slider:hover {
+    height: auto;
+  }
+  .sitemap-col h2 {
+    margin-bottom: 0;
+    padding-left: 0;
+    font-size: 30px;
+    line-height: 35px;
+  }
+  .sitemap-col {
+    height: 380px;
+  }
+  .pc-video {
+    display: none;
+  }
+
+  .mob-video {
+    display: block;
+  }
+  .blog-img-col,
+  .blog-img-col-3 {
+    width: 100%;
+    height: 400px;
+  }
+  .awards-section .container_inner.mob {
+    padding: 30px 30px 0;
+}
+  .awards-section .slider__nav {
+    margin-top: 20px;
+}
+  .mt20-m{
+    margin-top: 20px !important;
+  }
+  
+  .mb0-m{
+    margin-bottom: 0px;
+  }
+  .mb20-m{
+    margin-bottom: 20px;
+  }
+  .mb-80-m{
+    margin-bottom: 80px;
+  }
+  
+  /*Add CSS on 5-7-2024 */
+  .mt0-m {
+    margin-top: 0px;
+  }
+  .about-us-value .swiper-button-next, .about-us-value .swiper-button-prev{
+    color: #000;
+    background: #fff;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    top: 24%;
+  }
+  .about-us-value .swiper-button-next:after, .about-us-value .swiper-button-prev:after {
+    font-size: 25px;
+    line-height: 30px;
+}
+/* Add Css on 9-7-2024 */
+.pb20-m {
+    padding-bottom: 20px !important;
+}
+.section.floorplan_sec {
+    padding-bottom: 30px;
+}
+.accordion-content{
+    padding: 0px 10px 0px !important;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+.accordion {
+    padding-bottom: 10px;
+}
+.con_box, .con_box:hover {
+    margin-bottom: 25px;
+}
+  /*Add CSS on 11-7-2024 */
+  .mt10-m{
+    margin-top: 10px;
+  }
+  .mb15-m{
+    margin-bottom: 15px;
+  }
+  .gallery-img img:hover {
+    transform: scale(1.1);
+    margin-bottom: 20px;
+}
+.gallery-img img {
+    transition: all 2s ease;
+    padding-bottom: 20px;
+}
+.mt0-m {
+    margin-top: 0px !important;
+}
+/*Add CSS on 12-7-2024 */
+      .explore-btn {
+        margin-bottom: 15px;
+        padding-left: 15px;
+    }
+      .explore-btn a span {
+        margin-right: 5px !important;
+    }
+  .hospitality_main img {
+    margin-bottom: 15px;
+}
+/*Add CSS on 18-7-2024 */
+.blogs_list_sec .sticky-icon {
+    margin-bottom: 30px;
+}
+  .blogs_main_page .banner_content h1 {
+    font-size: 32px;
+    line-height: 35px;
+}
+  .blog-post span {
+    font-size: 3rem;
+     margin-bottom: 10px;
+}
+  .blog-img {
+    margin-bottom: 10px;
+}
+    .data.no-caps {
+      font-size: 6em;
+      margin-top: 5px;
+  }
+}
+
+@media (max-width: 600px) {
+
+        .proj_about2_sec p a {
+    color: #000;
+}
+        .romen-pointer li { {/* Css Added for mobile view on NRI Page on 29-05-2025 */}
+    font-size: 20px;
+    margin-bottom: 20px;
+}  
+
+        .rich-cms .pointer p {
+    font-size: 22px;
+    line-height: 30px;
+}
+
+        .blog-post span i { 
+    font-size: 1.2rem;
+}
+         .rich-cms li {
+    font-size: 22px;
+margin-bottom: 0.75em;
+  }
+
+ul {
+  padding: 20px;
+  margin: 0;
+  list-style: none;
+}
+
+   .blog-post span {
+        font-size: 2rem;
+    }
+
+    .main-title {
+        font-size: 2rem;
+        line-height: 2rem;
+    }
+
+  .vector {
+        top: 7em;
+        width: 30%;
+    }
+
+    .fev-navratri {
+        margin-top: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 0px;
+   }
+        
+  .fev-navratri img{
+     height:100px
+  } 
+  .banner_title .video-banner-title {
+    font-size: 25px;
+  }
+     h1 {
+        font-size: 2rem; {/* Css Changed from 3rem to 2rem for mobile view */}
+        line-height: 2rem; {/* Css Changed from 3rem to 2rem for mobile view */}
+        padding-left: 10px;
+    }
+  h1 span {
+    font-size: 2rem; {/* Css Changed from 2.5rem to 2rem for mobile view */}
+    line-height: 2rem; {/* Css Changed from 2.5rem to 2rem for mobile view */}
+    display: block;
+  }
+  h1 span img {
+    max-width: 40px;
+  }
+  h2 {
+    font-size: 2rem;
+    line-height: 2rem;
+  }
+  h2 span {
+    font-size: 2rem; {/* Css Changed from 1.5rem to 2rem for mobile view on 29-05-2025 */}
+    line-height: 1.5rem;
+  }
+  p {
+    font-size: 20px;
+    line-height: 25px;
+  }
+  .col_50 {
+    padding: 0 10px;
+  }
+
+  .explore-btn a {
+    padding-right: 0px;
+    font-size: 18px; /*Change font-size: 16px on 12-6-24*/
+  }
+
+  .explore-btn a span {
+    width: 35px; /*Change width: 45px on 12-6-24*/
+    height: 35px; /*Change height: 45px on 12-6-24*/
+    margin-right: 5px; /*Change margin-right: 0px on 12-6-24*/
+    font-size: 18px; /*Change font-size: 13px on 12-6-24*/
+    padding: 10px 0; /*Change padding: 13px 0 on 12-6-24*/
+  }
+  .explore-btn a span svg {
+    width: 14px;
+  }
+  .col_30 {
+    width: 100%;
+    float: left;
+  }
+  .col_70 {
+    padding: 0px 10px;
+    width: 100%;
+    padding-top: 15px;
+  }
+  .proj_banner .banner_content h1 {
+    font-size: 35px;
+    line-height: 45px;
+  }
+  .proj_banner .banner_content h2 {
+    font-size: 20px;
+    line-height: 30px;
+  }
+  h3 {
+    font-size: 2rem;
+    line-height: 1.2em;
+  }
+  .spec_content_right ul li span {
+    font-size: 18px;
+  }
+  .con_box {
+    width: 95%;
+    min-height: 0;
+    height: auto;
+  }
+  .con_box:hover {
+    height: auto;
+  }
+  .proj_spec_slider {
+    width: 95%;
+  }
+  .project_btn_container {
+    flex-flow: wrap;
+  }
+  .spec_slide {
+    height: 17rem;
+  }
+  .cp-btn h3 {
+    font-size: 1.8rem;
+  }
+  .slider__card {
+    width: 100% !important;
+  }
+  .banner_content h1 {
+    font-size: 35px;
+    line-height: 45px;
+  }
+  .banner_content h2 {
+    font-size: 16px;
+    line-height: 26px;
+  }
+  .key_highlights ul li {
+    padding: 5px 0px;
+    font-size: 20px;
+  }
+  .key_highlights ul {
+    padding-left: 20px;
+  }
+  .title-gallery-col {
+    height: 320px;
+    width: 98%;
+    margin: 1%;
+  }
+  .testimonail_col {
+    width: 98%;
+    float: left;
+    margin: 1%;
+  }
+  .contact_details {
+    padding: 20px;
+  }
+  .section {
+    padding-top: 20px;
+    padding-bottom: 0px;
+  }
+  .edu_col {
+    padding: 0px 0;
+  }
+  .explore-btn {
+    margin-bottom: 15px; {/*changed to 15px to 100px for dussehra festival idea IMPORTANT */} 
+  }
+  ol {
+    font-size: 20px;
+    line-height: 25px;
+  }
+  .nri_sec h3 {
+    font-size: 30px;
+  }
+  .table_sec table td,
+  .table_sec table th {
+    font-size: 18px;
+  }
+  .col2 {
+    width: 100%;
+    float: left;
+    padding: 0 25px;
+    padding-bottom: 20px;
+  }
+  .edu_col h3 {
+    font-size: 30px;
+    text-align: left;
+    margin-bottom: 10px;
+  }
+  .sustainable ul {
+    font-size: 20px;
+    line-height: 25px;
+  }
+  .accordion-title h3 {
+    font-size: 24px; /* Change font-size: 25px on 12-6-24*/
+    line-height: 25px; /*Change line-height: 30px on 12-6-24*/
+  }
+  .menu-nav-logo {
+    margin-top: 50px;
+  }
+  .close {
+    position: absolute;
+    top: 10px;
+    right: 30px;
+    left: auto;
+  }
+  .mob_header {
+    display: block;
+  }
+
+  .pc_header {
+    display: none;
+  }
+
+  .mobile_logo img {
+    width: 100%;
+  }
+  .mobile_menu_btn {
+    padding: 0px;
+    width: 40px;
+    float: right;
+    margin-right: 0px;
+  }
+  .mobile_menu_btn img {
+    width: 100%;
+  }
+  .mobile_logo {
+    width: 200px;
+    float: left;
+    height: 38px;
+  }
+  .header {
+    background: #fff;
+  }
+  .header_inner {
+    padding: 10px 0;
+  }
+  .mobie_enquiry {
+    display: block;
+  }
+  .footer_bottom {
+    padding-bottom: 60px;
+    flex-flow: column;
+    margin-top: 10px;
+    padding-top: 10px;
+  }
+
+  .footer_copy p {
+    margin: 0;
+    font-size: 18px;
+  }
+
+  .privacy p {
+    margin: 0;
+    font-size: 18px;
+  }
+
+  .img-banner {
+    min-height: 0;
+    width: 100%;
+    max-height: 350px;
+    height: 100vh;
+    margin-top: 67px;
+  }
+  .footer_social {
+    flex-flow: column;
+    justify-content: center;
+    margin-top: 0px;
+  }
+  .footer_logo {
+    margin: auto;
+    margin-bottom: 20px;
+  }
+  .banner_title {
+    top: 30%;
+    z-index: 2;
+  }
+  .banner_title .video-banner-title {
+    font-size: 20px;
+  }
+  .video_banner {
+    max-height: 80vh;
+    margin-top: 67px;
+    height: 300px;
+    min-height: 0;
+  }
+  .btn_pre svg,
+  .btn_nxt svg {
+    width: 15px;
+  }
+  .slider__nav {
+    background: none;
+    border: 1px solid;
+  }
+  .banner_content {
+    top: 35%;
+    padding: 0 10px;
+  }
+  .effectless_banner {
+    width: 100%;
+    float: left;
+    margin-top: 67px;
+  }
+  .swiper-banner {
+    height: 50vh;
+    margin-top: 64px;
+  }
+  .heading-blog {
+    font-size: 10em;
+  }
+  .text-blog {
+    font-size: 7em;
+  }
+  .link-author {
+    font-size: 9em;
+  }
+  .card-text .data {
+    font-size: 6em;
+  }
+  .card-text .time {
+    font-size: 6em;
+  }
+  .heading-1 {
+    max-width: 100%;
+    font-size: 10em;
+  }
+  .rich-cms p {
+    font-size: 22px;
+  }
+  .menu_nav ul li a {
+    font-size: 25px;
+  }
+  .header_footer_social .footer_social_list li a {
+    font-size: 30px;
+  }
+  .menu_contact li a {
+    font-size: 22px;
+  }
+  .proj_about2_inner {
+    margin-bottom: 0px;
+  }
+  .discover-m span {
+    font-size: 18px; /*Change font-size: 24px on 12-6-24*/
+  }
+  
+  /*Added css for discover button arrow spacing on 12-6-24*/
+  .discover-m span:nth-child(2) {
+    width: 18px;
+    margin-left: 8px;
+ }
+  
+  .testimonail_col span {
+    font-size: 24px;
+    line-height: 34px;
+  }
+  .menu_contact {
+    margin-top: 20px;
+  }
+  .react-tabs__tab {
+    font-size: 24px;
+  }
+  .uparrow {
+    bottom: 80px;
+  }
+  .modal-content {
+    max-width: 80%;
+  }
+  .proj_about_left:after {
+    bottom: 0rem;
+    right: 0rem;
+    left: 0rem;
+    top: 0rem;
+  }
+  .home-about-slider {
+    height: 300px;
+  }
+  .chalets-item .chalets-item__img {
+    height: 310px;
+  }
+  .home-about-img {
+    height: 366px;
+  }
+  .about-img2 {
+    height: 280px;
+  }
+  .about-sandeep-img {
+    height: 425px;
+  }
+  .mission-img {
+    height: 560px;
+  }
+  .vision-img {
+    height: 350px;
+  }
+  .spec-img {
+    height: 284px;
+  }
+  .react-loader-outer {
+    height: auto;
+    max-width: 100%;
+    overflow: hidden;
+  }
+
+  #react-logo {
+    margin: 0;
+  }
+
+  .react-logo-outer {
+    position: relative;
+    float: right;
+    width: 80px;
+    height: auto;
+    overflow: hidden;
+    margin-left: 0px;
+    margin-top: 0;
+    margin-right: 5px;
+  }
+
+  #react-logo3 {
+    margin-top: -20px;
+  }
+  .sec404 h1 {
+    font-size: 100px;
+    line-height: 100px;
+  }
+  .tab-enquiry {
+    display: none;
+  }
+  .mobie_projects {
+    display: block;
+  }
+  .mobie_projects a {
+    font-size: 20px;
+    padding: 20px 0;
+  }
+  .sitemap-col {
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+  }
+  .sitemap-col h2 {
+    margin-top: 30px;
+  }
+  .form-col {
+    width: 100%;
+  }
+  .blog-img-col,
+  .blog-img-col-3 {
+    height: 300px;
+  }
+  .video_banner {
+    display: none;
+  }
+  .mobile-banner {
+  display: block;
+  aspect-ratio: 1 / 1; /* Maintains aspect ratio */
+}
+  .project_btn a {
+    display: flex;
+    justify-content: center;
+    justify-content: flex-start;
+    padding-left: 30px;
+}
+  /*Added css for accordian on 12-6-24*/
+  .accordion-title .acc-title {
+    width: 90%;
+    padding-left: 10px;
+    display: flex;
+    align-items: center;
+}
+    /*Added Css on 29-07-2024 */
+  .blog-post h2 {
+    margin-bottom: 15px;
+}
+  .rich-cms ul {
+    margin-left: 20px;
+}
+}
+
+  /* Added css on 7-8-2024 */
+
+@media screen and (max-width: 480px){
+
+            .con_box ul li {
+        font-size: 18px;
+    }
+
+                .ml0-title {
+  margin-left: 10px;
+}
+  
+   .vector {
+        top: 8em;
+        width: 35%;
+    }
+
+  .fev-navratri {
+margin-top: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 0px;
+}
+
+    .fev-navratri img{
+height: 90px
+}
+
+ul.number-points {
+list-style: auto;
+font-size: 30px;
+margin-left: 10px;
+}
+
+  ul.ame {
+display: flex;
+justify-content: flex-start;
+flex-wrap: wrap;
+}
+  
+    .disclaimer-content img {
+    
+    width: 330px;
+    }
+    .disclaimer-icon {
+        top: -20px;
+        left: 97%;
+    }
+
+  /* Added New Css for ganesh chaturthi Element 0n 06-09-2024 */
+                .ml65-title-sec {
+  margin-left: 65px;
+}
+
+                              .ml35-title {
+  margin-left: 35px;
+}
+        
+.image-wrapper {
+position: absolute;
+        left: 3px;
+        top: -12px;
+
+}
+
+.title-image {
+height: 110px;
+width: auto;
+}
+
+.image-wrapper-sec {
+position: absolute;
+        left: 3px;
+        top: -10px;
+
+}
+  
+.title-image-sec {
+height: 140px;
+width: auto;
+}
+
+   .main-title-margin {
+
+line-height: 1rem;
+margin-left: 25px;
+}
+
+{/* .mobile-banner {
+min-height: 600px;
+} */}
+  h1.main-title.christmas {
+    margin-left: 50px;
+}
+img.fev-christmas {
+        height: 100px !important;
+        position: absolute;
+        left: 15px !important;
+        top: 8.4% !important;
+    }
+  h1.main-title.christman02 {
+    margin-left: 63px;
+  }
+    .fev-christmas2 {
+        height: 130px !important;
+        position: absolute;
+        bottom: 22.3% !important;
+        right: 359px !important;
+    }
+  
+}
+@media screen and (max-width: 420px){
+.fev-christmas2 {
+        height: 130px !important;
+        position: absolute;
+        bottom: 22.2% !important;
+        left: 5px;
+    }
+}
+@media (max-width: 400px) {
+
+        .ml0-title {
+  margin-left: 10px;
+}
+
+                      .ml35-title {
+  margin-left: 45px;
+}
+
+                .ml65-title-sec {
+  margin-left: 75px;
+}
+
+  .vector {
+        top: 11em;
+        width: 35%;
+    }
+
+  .fev-navratri {
+    margin-top: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 0px;
+}
+
+      .fev-navratri img{
+        height: auto;
+        width: 300px;
+}
+
+  /* Added New Css for ganesh chaturthi Element 0n 06-09-2024 */
+
+.image-wrapper {
+        position: absolute;
+        left: 2.5px;
+        top: -12px;
+}
+        
+.title-image {
+height: 110px;
+width: auto;
+}
+
+    .image-wrapper-sec {
+                position: absolute;
+        left: 2.5px;
+        top: -16px;
+    }
+
+.title-image-sec {
+        height: 145px;
+width: auto;
+}
+
+.main-title-margin {
+  line-height: 1rem;
+  margin-left: 25px;
+}
+  
+  /* Added css on 7-8-2024 */
+  
+.disclaimer-icon {
+    position: absolute;
+    top: -4%;
+    left: 94%;
+  }
+
+  .disclaimer-content img.mob {
+    width: 300px;
+  }
+  /* 7-8-2024*/
+
+  .chalets-item__name {
+    font-size: 24px;
+  }
+  .chalets-item__name span {
+    font-size: 20px;
+  }
+
+  .chalets-item {
+    padding: 20px;
+  }
+  .con_box ul li {
+    font-size: 18px;
+  }
+  .project_btn {
+    width: 15.4375rem;
+    height: 4rem;
+    margin: 10px;
+  }
+  .spec_slide {
+    height: 12rem;
+  }
+  .title-gallery-col {
+    width: 98%;
+    height: 250px;
+  }
+  .contact_icon {
+    width: 30px;
+    margin-right: 10px;
+  }
+  .table_sec table td,
+  .table_sec table th {
+    font-size: 18px;
+  }
+  .buying_row {
+    padding: 0;
+  }
+  .menu_container {
+    padding: 30px 20px;
+  }
+  .menu_contact li a {
+    font-size: 22px;
+  }
+  .modal-content {
+    max-width: 90%;
+  }
+  .home-about-slider {
+    height: 250px;
+  }
+  .chalets-item .chalets-item__img {
+    height: 280px;
+  }
+  .home-about-img {
+    height: 300px;
+  }
+  .about-img2 {
+    height: 250px;
+  }
+  .mission-img {
+    height: 420px;
+  }
+  .vision-img {
+    height: 275px;
+  }
+  .spec-img {
+    height: 220px;
+  }
+  .blog-img-col,
+  .blog-img-col-3 {
+    height: 200px;
+  }
+{/*  .mobile-banner {
+    min-height: 350px ;
+  } */}
+  
+ {/* .mobile-banner img {
+    height: 450px !important;
+    width: 100% !important;
+    object-fit: cover;
+    } */}
+    /*Added Css on 29-07-2024 */
+  .blog-post h2 {
+    margin-bottom: 15px;
+}
+  .rich-cms ul {
+    margin-left: 20px;
+}
+h1.main-title.christmas {
+    margin-left: 50px;
+}
+       img.fev-christmas {
+        height: 166px !important;
+        position: absolute;
+        top: 4.6% !important;
+        left: -18px !important;
+    }
+  h1.main-title.christman02 {
+    margin-left: 80px;
+  }
+    .fev-christmas2 {
+        height: 281px !important;
+        position: absolute;
+        left: -54px !important;
+        bottom: 24.8% !important;
+    }
+ 
+  
+}
+
+@media (min-width: 1201px){
+  /*awards-section .container_inner.pc Added CSS on 20-6-24*/
+.awards-section .container_inner.pc {
+    display: flex;
+    flex-wrap: wrap;
+}
+}
